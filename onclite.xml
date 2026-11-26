@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest>
+  <!-- Remotes -->
+  <remote name="codeberg"
+          fetch="https://codeberg.org/hadad/"
+          revision="lineage-23.2"
+          clone-depth="1" />
+
+  <remote name="onclite"
+          fetch="https://github.com/onclite/"
+          clone-depth="1" />
+
+  <!-- Hardware -->
+  <project path="hardware/xiaomi" name="LineageOS/android_hardware_xiaomi" clone-depth="1" revision="lineage-23.2" />
+
+  <!-- Clang -->
+  <project path="prebuilts/clang/kernel/linux-x86/clang-proton" name="proton-clang" remote="onclite" revision="20210123" />
+
+  <!-- Device (Your Adapted GitHub Tree) -->
+  <project path="device/xiaomi/onclite" name="lunarshade141/android_device_xiaomi_onclite" remote="github" revision="lineage-23.2" clone-depth="1" />
+
+  <!-- Kernel -->
+  <project path="kernel/xiaomi/onclite" name="android_kernel_xiaomi_onclite" remote="codeberg" />
+
+  <!-- Vendor -->
+  <project path="vendor/xiaomi/onclite" name="android_vendor_xiaomi_onclite" remote="codeberg" />
+</manifest>
